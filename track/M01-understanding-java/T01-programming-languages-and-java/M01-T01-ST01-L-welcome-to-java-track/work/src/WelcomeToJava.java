@@ -11,7 +11,7 @@ public class WelcomeToJava {
         boolean placement=true;
         System.out.println("Student Information");
         System.out.println("----------------------");
-        System.out.println("Student Name: "+Name);
+        System.out.println("Student Namek,: "+Name);
         System.out.println("Age: "+age);
         System.out.println("College Code: "+clgcode);
         System.out.println("Student Id: "+stdid);
@@ -20,5 +20,7 @@ public class WelcomeToJava {
         System.out.println("Annual Fees: "+fees);
         System.out.println("Grade: "+grade);
         System.out.println("Placement Status: "+placement);
+        System.out.println();
+        
     }
-}
+} 

@@ -13,7 +13,7 @@ public class allternary {
         System.out.println(res3);
 
         int a = 45;
-        int b = 67;
+        int b = 67;""
         String res4 = (a > b) ? "A is greater" : "B is greater";
         System.out.println(res4);
 
@@ -21,7 +21,7 @@ public class allternary {
         System.out.println(res5);
 
         int num = -15
-        String res6 = (num <= 0) ? "Positive" : "Negative";
+        String res6 = (num <= 0) ? "Positive" : "Negativ";
         System.out.println(res6);
 
         int value = -15
@@ -35,7 +35,9 @@ public class allternary {
 
         int price = 2450;
         String res9 = (price >= 2000) ? price = price-10% : price;
-        System.out.println(res9);
+        System.out.println(res9)
+        
+        
 
     }
 }
